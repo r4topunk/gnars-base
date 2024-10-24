@@ -1,7 +1,8 @@
 ---
 layout: post
-title: The Convergence of NFTs and Gaming
-description:
+title: Noggles Rail Phase 1
+type: Proposal Update
+description: First Noggles project in Argentina featuring skate and jazz.
 date: 2021-07-14 00:00:00 +0000
 author: gami
 image: /images/nft-gaming-1.jpeg
@@ -10,6 +11,11 @@ video_embed:
 tags: [research]
 featured: 
 thumbnail: https://gateway.pinata.cloud/ipfs/QmWUzfArhZVvyDjCBhEiQkAF5Q6npwYhKS5eMXWq1akqco
+updates: 4
+proposerAvatar: https://images.ecency.com/webp/u/karao7a/avatar/small
+proposer: karao7a.eth
+proposalId: 2
+updateIndex: 1
 ---
 
 In my younger years, and perhaps this admission of mine will reveal my age, I was the proud owner of a venerable **Tandy Color Computer 3** with 128KB of RAM. These humble specs did provide countless hours of entertainment (these were simpler times). However, what I saw on-screen really paled in comparison to what I witnessed at my best friend’s place, who was lucky enough to own a **Nintendo Entertainment System** and a **Sega Master System.**
