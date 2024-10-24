@@ -7,7 +7,6 @@ import { serialize } from "next-mdx-remote/serialize";
 import { MDXRemote, MDXRemoteSerializeResult } from "next-mdx-remote";
 import { promises as fs } from "fs";
 import path from "path";
-import Layout from "@/components/Layout";
 
 export const getStaticPaths = async () => {
   const templateDirectory = path.join(process.cwd(), "templates");
